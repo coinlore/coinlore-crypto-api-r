@@ -1,0 +1,7 @@
+^\.github$
+^LICENSE\.md$
+^README\.md$
+^cran-comments\.md$
+^.*\.Rproj$
+^\.Rproj\.user$
+^\.DS_Store$

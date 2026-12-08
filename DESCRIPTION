@@ -1,0 +1,28 @@
+Package: coinlore
+Title: Free Cryptocurrency Market Data from the 'CoinLore' API
+Version: 1.0.0
+Authors@R:
+    person("CoinLore", email = "contact@coinlore.com", role = c("aut", "cre", "cph"))
+Description: Client for the free 'CoinLore' cryptocurrency API v2
+    <https://www.coinlore.com/cryptocurrency-data-api>. Retrieves live prices,
+    market capitalization and trading volume for more than 15,000
+    cryptocurrencies, daily open-high-low-close-volume candles, intraday price
+    history, exchange markets, technical ratings, model forecasts, liquidity
+    ratings, sectors, the Crypto Fear and Greed Index and a coin screener.
+    Results are returned as data frames and lists. No API key or registration
+    is required.
+License: MIT + file LICENSE
+URL: https://github.com/coinlore/coinlore-crypto-api-r,
+    https://www.coinlore.com/cryptocurrency-data-api
+BugReports: https://github.com/coinlore/coinlore-crypto-api-r/issues
+Depends: R (>= 4.1)
+Imports:
+    curl (>= 5.0),
+    jsonlite (>= 1.8)
+Suggests:
+    testthat (>= 3.1.7)
+Config/testthat/edition: 3
+Encoding: UTF-8
+Language: en-US
+Roxygen: list(markdown = TRUE)
+Config/roxygen2/version: 8.1.2
