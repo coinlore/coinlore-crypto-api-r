@@ -1,8 +1,9 @@
 Package: coinlore
 Title: Free Cryptocurrency Market Data from the 'CoinLore' API
 Version: 1.0.0
-Authors@R:
-    person("CoinLore", email = "contact@coinlore.com", role = c("aut", "cre", "cph"))
+Authors@R: c(
+    person("Solus", "Titan", email = "contact@coinlore.com", role = c("aut", "cre")),
+    person("CoinLore", role = "cph"))
 Description: Client for the free 'CoinLore' cryptocurrency API v2
     <https://www.coinlore.com/cryptocurrency-data-api>. Retrieves live prices,
     market capitalization and trading volume for more than 15,000

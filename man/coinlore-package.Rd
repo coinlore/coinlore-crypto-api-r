@@ -58,11 +58,16 @@ Useful links:
 
 }
 \author{
-\strong{Maintainer}: CoinLore \email{contact@coinlore.com} [copyright holder]
+\strong{Maintainer}: Solus Titan \email{contact@coinlore.com}
 
 Authors:
 \itemize{
-  \item CoinLore \email{contact@coinlore.com} [copyright holder]
+  \item Solus Titan \email{contact@coinlore.com}
+}
+
+Other contributors:
+\itemize{
+  \item CoinLore [copyright holder]
 }
 
 }
